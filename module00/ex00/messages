@@ -69,6 +69,7 @@ MESSAGE 3:
 -Audience defined:"has never had a job before" told Claude exactly where to start, so it explained why pensions exist before how they work.
 
 -Language level stated:"very simple language" removed the table, the formula, and the technical terms.
+
 -Teaching role set:"as if you were teaching" produced a lesson structure (what, why, steps, example, what to do next) instead of a reference summary.
 
 -Same topic, different depth:"the first prompt gave an overview for a general reader, while the second gave a complete beginner a clear starting point and a first action.
