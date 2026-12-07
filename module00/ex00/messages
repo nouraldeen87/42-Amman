@@ -10,19 +10,7 @@ MESSAGE 1:
 
 -Result: One complete, ready-to-send email addressed to Marek, covering all five points, with a subject line and a signature as Project Manager at Lumio. Only your name needed adding.
 
--What made the difference:
-
--Role and context: naming your job, company, and the relocation gave Claude a real situation to write from.
-
--Named recipient: "Marek" removed the placeholder and fixed the relationship (manager).
-
--Explicit content list: the five bullet points told Claude exactly what to include, so nothing was guessed or missed.
-
--Tone and length stated: "professional and friendly," "concise, polite" meant no back-and-forth to adjust the style.
-
--Problem described: the AUBE launch details (client, 35 shops, 6 weeks, not going to plan) let Claude frame it as a request for a meeting instead of a vague complaint.
-
-
+-What made the difference: Clear context, a named recipient, specific content, defined tone and length, and a detailed problem helped Claude produce an accurate, professional email.
 
 
 
@@ -40,17 +28,7 @@ MESSAGE 2:
 
 -Result: One focused recipe, a one-pot cheesy chicken pasta. It was scaled for 4 people, took about 25 minutes, needed minimal cleanup, and came with kid-specific tips and moving-week shortcuts, all as an adjustable recipe card.
 
-What made the difference:
-
--Who it's for: family of four with children aged 9 and 6, so the dish had to be kid-friendly and the portions right.
-
--Constraint: under 30 minutes, which ruled out slow or complicated dishes.
-
--Situation: busy moving house, so the recipe was built around low effort and few dishes.
-
--Clear ask: a single easy dinner instead of an open-ended "idea," so I gave one specific answer rather than a list to choose from.
-
-
+What made the difference: Knowing the family size and children’s ages, time limit, busy situation, and request for one easy dinner helped produce a practical, kid-friendly recipe with minimal effort and cleanup.
 
 MESSAGE 3:
 
@@ -64,12 +42,4 @@ MESSAGE 3:
 
 -Result:A beginner-friendly lesson. It opened with a one-sentence definition, explained why pensions exist, walked through four plain steps (get a job, employer adds money, money grows, you retire), and used a small example (100 a month plus 50 from the employer). It replaced the formula with the "start early" idea, summed up the two pension types in one line each, and ended with what to do at a first job, plus a note on Jordan's Social Security.
 
--What made the difference:
-
--Audience defined:"has never had a job before" told Claude exactly where to start, so it explained why pensions exist before how they work.
-
--Language level stated:"very simple language" removed the table, the formula, and the technical terms.
-
--Teaching role set:"as if you were teaching" produced a lesson structure (what, why, steps, example, what to do next) instead of a reference summary.
-
--Same topic, different depth:"the first prompt gave an overview for a general reader, while the second gave a complete beginner a clear starting point and a first action.
+-What made the difference: Defining the audience, using simple language, requesting a teaching approach, and adjusting the depth helped Claude explain pensions clearly for a complete beginner.
