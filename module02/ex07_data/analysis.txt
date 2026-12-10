@@ -1,0 +1,26 @@
+CLEANING DONE
+- Duplicates removed: 7 (68 source rows, 61 unique clients). Removed → retained: [id_62] → [id_40]; [id_63] → [id_28]; [id_64] → [id_56]; [id_65] → [id_45]; [id_66] → [id_16]; [id_67] → [id_08]; [id_68] → [id_39].
+- Compared case-insensitive trimmed names, canonical planets, normalized dates, revenue and status. Used contact as a cross-check. Kept the lower original ID in each confirmed pair. For Workshop Vega, retained the available masked contact from the duplicate because the retained row had none.
+- Kept both House Stellar rows. The Betelgeuse V and Han Wavel records differ in planet, order history and revenue.
+- Standardised variant planet names, date formats and statuses. Interpreted short galactic years such as 18 as 7418. Trimmed name spacing and normalised capitalisation.
+- Converted revenue to plain decimal euros. Treated blanks for pre-7418 orders as zero for the 7418 revenue calculation.
+- Replaced IDs and nonempty contacts with stable placeholders. The ID aliases preserve the ordering of the source IDs. Contacts with no known value remain blank.
+
+ACTIVE CLIENTS TO FOLLOW UP
+| id | Client | Planet |
+|---|---|---|
+| [id_03] | Studio Zenith | Betelgeuse V |
+| [id_02] | Space Zenith | Betelgeuse V |
+| [id_13] | Studio Celestial | Betelgeuse V |
+| [id_07] | Gallery Arcturus | Betelgeuse V |
+| [id_54] | Boutique of the North | Han Wavel |
+| [id_53] | Workshop Eclipse | Han Wavel |
+| [id_23] | Counter Zenith | Ursa Minor Beta |
+| [id_17] | Decor Nebula | Ursa Minor Beta |
+| [id_20] | Studio Quasar | Ursa Minor Beta |
+| [id_22] | Space Comet | Ursa Minor Beta |
+
+RECOMMENDATIONS FOR MAREK
+1. Give Santraginus V the first dedicated account review after the move. It generated €246,952.27 in 7418, the highest of any planet.
+2. Assign an owner and check-in date to each top-five client. Together they account for 37.1% of 7418 revenue, so a delay or lost order would have a sizable impact.
+3. Start the reactivation campaign in Betelgeuse V and Ursa Minor Beta. They have four active clients each whose last order predates 7418, accounting for eight of the ten follow-ups.
