@@ -1,37 +1,62 @@
 PROGRAMME
 Day 1 — Saturday
-- Have breakfast before leaving from Light City spaceport at 08:00 on Deep Blue. Pack lunch for the journey.
-- Arrive at 14:00, check in to the Seaside Guesthouse and take a walk on Pink Sand Beach. Dinner nearby and night 1 at the guesthouse.
-
+- 06:30 Breakfast before departure (not included anywhere: budgeted at 8 EUR per person)
+- 08:00 Depart Light City spaceport on the Deep Blue regular spaceship (6 h)
+- 14:00 Arrive on Santraginus V. Check in at Seaside Guesthouse (family room, 4 people)
+- Lunch (budgeted as a full meal day, taken on board or on arrival)
+- 15:30-17:45 Pink sand beach (lifeguards 10:00-18:00)
+- Dinner near the guesthouse
 Day 2 — Sunday
-- Breakfast at the guesthouse. Visit the Towel Museum in the morning, then have lunch.
-- Spend the afternoon at Pink Sand Beach during lifeguard hours. Dinner nearby and night 2 at the guesthouse.
-
+- Breakfast at the guesthouse (included)
+- 10:00-17:00 Pink sand beach, with lunch break (boat trip not available on Sundays)
+- Dinner
 Day 3 — Monday
-- Breakfast, followed by sandcastle building on Pink Sand Beach. Have a picnic lunch and explore the shoreline in the afternoon.
-- Dinner nearby and night 3 at the guesthouse.
-
+- Breakfast at the guesthouse (included)
+- Morning: boat trip to meet the singing fish (open: every day except Sunday)
+- Lunch
+- Afternoon: pink sand beach (until 18:00)
+- Dinner
 Day 4 — Tuesday
-- Breakfast, then a family walk and games on Pink Sand Beach. Have lunch and keep the afternoon for beach time or a rest.
-- Dinner nearby and night 4 at the guesthouse.
-
+- Breakfast at the guesthouse (included)
+- 10:00-17:00 Pink sand beach, free day (water park closed on Tuesdays and not in budget anyway)
+- Lunch and dinner
 Day 5 — Wednesday
-- Breakfast and checkout. Take a final walk on Pink Sand Beach, then have lunch.
-- Leave Santraginus V on Deep Blue at 16:00. Have a packed dinner on the return journey. Arrival in Light City at about 22:00, using the six-hour journey time.
+- Breakfast at the guesthouse (included), check out
+- 10:00-13:00 Pink sand beach
+- Lunch, then transfer to the spaceport
+- 16:00 Depart Santraginus V on the Deep Blue (6 h)
+- 22:00 Arrive in Light City. Dinner (budgeted as a full meal day)
+
+ASSUMPTIONS
+- Return fares cover both directions on the Deep Blue. The catalogue only gives the 16:00 return departure, so I assume the same 6 h journey, arriving at 22:00.
+- No time difference between Light City and Santraginus V.
+- The spaceport-to-guesthouse transfer is on foot or free: the catalogue prices no local transport.
+- Both children (9 and 6) are under 12, so they get child fares and child meal rates.
 
 BUDGET
-| Item | Calculation | Amount (€) |
-|---|---|---:|
-| Transport | 2 × €180 + 2 × €90, return fares | 540.00 |
-| Accommodation | 1 family room × 4 nights × €120, breakfast included | 480.00 |
-| Meals | 5 × (2 × €25 + 2 × €15) for lunch and dinner, plus Saturday breakfast allowance of 4 × €8 | 432.00 |
-| Activities | Museum: 2 × €10 + 2 × €0. Beach: €0 | 20.00 |
-| Total | €540 + €480 + €432 + €20 | 1,472.00 |
+| Item                          | Calculation                                              | Amount (€) |
+|-------------------------------|----------------------------------------------------------|------------|
+| Transport, adults             | 2 adults x 180 (return)                                  | 360        |
+| Transport, children           | 2 children x 90 (return)                                 | 180        |
+| Accommodation                 | 1 family room x 120 x 4 nights (breakfast included)      | 480        |
+| Meals, adults (lunch+dinner)  | 2 adults x 25 x 5 days                                   | 250        |
+| Meals, children (lunch+dinner)| 2 children x 15 x 5 days                                 | 150        |
+| Breakfast, Saturday outbound  | 4 people x 8 x 1 day (breakfasts Sun-Wed are included)   | 32         |
+| Activity: boat trip, adults   | 2 adults x 15                                            | 30         |
+| Activity: boat trip, children | 2 children x 8                                           | 16         |
+| Pink sand beach               | free                                                     | 0          |
+| Total                         | 360 + 180 + 480 + 250 + 150 + 32 + 30 + 16               | 1,498      |
+
+Subtotals: Transport 540 | Accommodation 480 | Meals 432 (250 + 150 + 32) | Activities 46
+Sum: 540 + 480 + 432 + 46 = 1,498
+Ceiling: 1,500 - 1,498 = 2 left (within budget)
 
 CHECKS
-- The Saturday-to-Wednesday schedule uses four nights. Transport is available on the planned days. Return fares already cover both directions.
-- Both children are under 12 and qualify for the child fares. The Seaside family room sleeps four and accepts children. The Big Fish Hotel is restricted to adults and children over 12, and Wave Campsite is closed for works.
-- The museum is open Sunday. The boat does not run Sunday, the water park is closed Tuesday, and both children are below the dive's minimum age of 10.
-- Beach time is free, with lifeguards from 10:00 to 18:00. No fishing because the fish are protected.
-- Meals are budgeted for all five days, including travel days. Four guesthouse breakfasts are included. Saturday breakfast is budgeted separately using the catalogue's rate as an allowance.
-- The catalogue gives a five-minute walk between the guesthouse and beach. The plan assumes walking for local transfers. The verified total leaves €28.00 of the €1,500 ceiling as a buffer.
+- Room occupancy: 1 family room = 4 people (2 adults + 2 children). One room is enough.
+- Nights: Sat, Sun, Mon, Tue = 4 nights (not 5), so 4 x 120. Hotel breakfasts: Sun, Mon, Tue, Wed = 4, so only Saturday's is paid separately.
+- Age limits: The Big Fish Hotel is adults and children over 12 only, so it is excluded (9 and 6). Discovery dive is from age 10, so the 9-year-old cannot do it and it is excluded. Child rates apply (under 12) for both children.
+- Closure days: Boat trip is on Monday (closed Sunday). Water park is closed Tuesday and was dropped for budget reasons. Wave Campsite is closed for works (reopens in 2 months), so it is unavailable.
+- Travel timings: Depart 08:00 + 6 h = 14:00 arrival. Return 16:00 + 6 h = 22:00 arrival. Beach visits stay within lifeguard hours (10:00-18:00); Saturday's visit starts after the 14:00 arrival and check-in.
+- Meals: Lunch and dinner are budgeted on all 5 days, including both travel days, as the catalogue counts arrival and departure days as full days.
+- Budget ceiling: Total 1,498 is at most 1,500. Alternatives were rejected: Marlin express shuttle would cost 2 x 320 + 2 x 160 = 960 in transport (total 1,918); adding the water park (2 x 20 + 2 x 12 = 64) gives 1,516; adding the Towel Museum (2 x 10 = 20) gives 1,518.
+- Planning mistake prevented: Booking The Big Fish Hotel (4 x 210 = 840) for its pool and spa would have broken the age rule (the children are under 12 and not accepted) and blown the budget.
