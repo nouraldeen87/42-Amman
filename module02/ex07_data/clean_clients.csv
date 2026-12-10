@@ -1,0 +1,62 @@
+id,client_name,planet
+[id_01],House Stellar,Betelgeuse V
+[id_02],Space Zenith,Betelgeuse V
+[id_03],Studio Zenith,Betelgeuse V
+[id_04],Workshop Nebula,Betelgeuse V
+[id_05],Boutique Pulsar,Betelgeuse V
+[id_06],Lights Sirius,Betelgeuse V
+[id_07],Gallery Arcturus,Betelgeuse V
+[id_08],Lights Orion,Betelgeuse V
+[id_09],Bazaar Nebula,Betelgeuse V
+[id_10],Gallery Nebula,Betelgeuse V
+[id_11],Decor Eclipse,Betelgeuse V
+[id_12],Bazaar Andromeda,Betelgeuse V
+[id_13],Studio Celestial,Betelgeuse V
+[id_14],Decor Sirius,Betelgeuse V
+[id_15],Decor Pulsar,Ursa Minor Beta
+[id_16],Gallery Sirius,Ursa Minor Beta
+[id_17],Decor Nebula,Ursa Minor Beta
+[id_18],Studio Sirius,Ursa Minor Beta
+[id_19],Lights Vega,Ursa Minor Beta
+[id_20],Studio Quasar,Ursa Minor Beta
+[id_21],House Vega,Ursa Minor Beta
+[id_22],Space Comet,Ursa Minor Beta
+[id_23],Counter Zenith,Ursa Minor Beta
+[id_24],House Nebula,Ursa Minor Beta
+[id_25],Studio of the North,Ursa Minor Beta
+[id_26],Counter Quasar,Ursa Minor Beta
+[id_27],Decor Zenith,Ursa Minor Beta
+[id_28],Bazaar Comet,Ursa Minor Beta
+[id_29],Workshop of the North,Ursa Minor Beta
+[id_30],Space of the North,Ursa Minor Beta
+[id_31],Workshop Aurora,Magrathea
+[id_32],House of the North,Magrathea
+[id_33],Decor Orion,Magrathea
+[id_34],Workshop Celestial,Magrathea
+[id_35],Boutique Celestial,Magrathea
+[id_36],Counter Pulsar,Magrathea
+[id_37],Studio Orion,Santraginus V
+[id_38],Studio Vega,Santraginus V
+[id_39],Workshop Vega,Santraginus V
+[id_40],Lights Celestial,Santraginus V
+[id_41],Gallery Celestial,Santraginus V
+[id_42],Decor Arcturus,Santraginus V
+[id_43],Decor Stellar,Santraginus V
+[id_44],Bazaar Eclipse,Santraginus V
+[id_45],Lights Arcturus,Vogsphere
+[id_46],Decor Aurora,Vogsphere
+[id_47],Workshop Comet,Vogsphere
+[id_48],Boutique Quasar,Vogsphere
+[id_49],Space Arcturus,Vogsphere
+[id_50],Boutique Comet,Vogsphere
+[id_51],Boutique Zenith,Vogsphere
+[id_52],Bazaar Pulsar,Han Wavel
+[id_53],Workshop Eclipse,Han Wavel
+[id_54],Boutique of the North,Han Wavel
+[id_55],Lights of the North,Han Wavel
+[id_56],Boutique Stellar,Han Wavel
+[id_57],Space Vega,Han Wavel
+[id_58],Workshop Andromeda,Han Wavel
+[id_59],Counter Orion,Han Wavel
+[id_60],Counter Celestial,Han Wavel
+[id_61],House Stellar,Han Wavel
