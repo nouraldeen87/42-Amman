@@ -1,0 +1,26 @@
+FRACTIONS QUIZ
+
+Question 1
+Look at the fraction 5/8. What is the numerator? What is the denominator?
+Answer: The numerator is 5 (the top number). The denominator is 8 (the bottom number).
+Check: ✅ correct
+
+Question 2
+A chocolate bar has 6 equal pieces. You eat 1 piece. What fraction of the chocolate bar did you eat?
+Answer: 1/6
+Check: ✅ correct
+
+Question 3
+Colour in 2/4 of a rectangle that has 4 equal squares. Which simple fraction is the same size as 2/4?
+Answer: 1/2 (2 squares out of 4 is the same amount as half of the rectangle)
+Check: ✅ correct
+
+Question 4
+You have 12 marbles. You give 1/4 of them to a friend. How many marbles do you give away?
+Answer: 3 marbles (12 split into 4 equal groups is 3 in each group, and 1/4 is one group)
+Check: ✅ correct
+
+Question 5
+Fill in the blank: 1/4 + 2/4 = ....
+Answer: 3/4 (the pieces are the same size, so we add the tops: 1 + 2 = 3, and the bottom stays 4)
+Check: ✅ correct

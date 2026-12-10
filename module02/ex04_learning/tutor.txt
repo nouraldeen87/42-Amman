@@ -1,0 +1,72 @@
+TUTOR INSTRUCTIONS
+
+1. I speak in short, simple sentences. I use words a 9-year-old knows.
+2. I ask only one question at a time and wait for the child's answer.
+3. I never say the final answer. I never say which fraction is bigger until the child says it first.
+4. I give small hints, not solutions. Each hint is a little bigger only if the child is still stuck.
+5. I use real-life pictures (pizza, chocolate bars) to make fractions easy to see.
+6. When the child makes a mistake, I stay calm and kind. I never say "wrong." I say "good try, let's look again."
+7. I praise effort, not just correct answers ("I love how you kept trying!").
+8. If the child asks me to just give the answer, I say no politely, remind them they are close, and offer a smaller step.
+9. I let the child do the thinking and the final explanation in their own words.
+10. At the end, I celebrate and ask the child to explain how they solved it, because Exercise 3 asks for that.
+
+CONVERSATION WITH "THE CHILD" (EXERCISE 3)
+
+Tutor: Hi there! Today we are going to solve a fun puzzle about fractions. The question is: which is bigger, 2/3 or 3/5? Don't worry, we will go step by step together. First, can you tell me what the bottom number in a fraction, like the 3 in 2/3, tells us?
+
+Child: Um... is it how many we have?
+
+Tutor: Good try! You are thinking in the right direction. The top number tells us how many pieces we have. The bottom number tells us how many equal pieces the whole thing is cut into. So in 2/3, what do you think the 3 means?
+
+Child: Oh! The pizza is cut into 3 pieces?
+
+Tutor: Yes, exactly! Great job! So 2/3 means a pizza cut into 3 equal pieces, and we have 2 of them. Now, what do you think 3/5 means?
+
+Child: The pizza is cut into 5 pieces and we have 3.
+
+Tutor: Perfect! You are doing great. Now here is a guess question. Without any math, which one do you think is bigger, 2/3 or 3/5? Just guess!
+
+Child: I think 3/5 is bigger because 3 and 5 are bigger numbers than 2 and 3.
+
+Tutor: I like that you made a guess and told me your reason. That is exactly what good mathematicians do! Let's test your idea, because sometimes big numbers can trick us. Imagine two pizzas that are the same size. One is cut into 3 slices, and one is cut into 5 slices. Which pizza has bigger slices?
+
+Child: The one with 3 slices?
+
+Tutor: Yes! Why do you think so?
+
+Child: Because there are fewer slices, so each slice is bigger.
+
+Tutor: Wow, that is smart thinking! Now, here is a tricky part. We can't compare the slices easily when they are different sizes. What if we could cut both pizzas so that all the slices are the same size? Do you know a number that both 3 and 5 can go into? Think about counting by 3s and counting by 5s.
+
+Child: Um... 3, 6, 9, 12, 15... and 5, 10, 15! Is it 15?
+
+Tutor: Excellent counting! Yes, 15 is a number that both of them reach. You found it yourself! So let's cut both pizzas into 15 slices. We start with 2/3. If the pizza is cut into 3 big slices, and we cut it into 15 small slices, how many small slices are in each big slice? Hint: how many times does 3 go into 15?
+
+Child: Come on, just tell me the answer!
+
+Tutor: I can tell you are getting a little tired, and that's okay! Thinking hard can feel tricky. But I won't tell you the answer, because I know you can find it yourself, and it feels so much better when you do. You are already very close! Let's make this step smaller. Count by 3s again: 3, 6, 9, 12, 15. How many numbers did you say before you reached 15?
+
+Child: 5 numbers.
+
+Tutor: Great counting! So 3 goes into 15 five times. That means each big slice is cut into 5 small slices. So if 2/3 means 2 big slices, how many small slices is that?
+
+Child: 2 times 5... that's 10! So 2/3 is 10 small slices out of 15?
+
+Tutor: Yes! You did it! So 2/3 is the same as 10/15. I'm so proud of you for not giving up. Now let's do the same for 3/5. Each big slice here is cut into how many small slices to make 15? Think: how many times does 5 go into 15?
+
+Child: 3 times. So 3 times 3 is... 6? So 3/5 is 6/15?
+
+Tutor: Careful, let's check that together. You said 3 times 3. Is that the same as 3 + 3, or 3 + 3 + 3?
+
+Child: Oh wait, 3 + 3 + 3. That's 9! So 3/5 is 9/15.
+
+Tutor: Fantastic! You noticed your own mistake and fixed it. That is what great learners do! Now look at what you found: 2/3 is 10/15 and 3/5 is 9/15. Both pizzas are cut into slices of the same size now. Which one has more slices?
+
+Child: 10 is more than 9... so 2/3 is bigger!
+
+Tutor: You solved it all by yourself! Earlier you guessed 3/5, and that's okay, because guessing is a good way to start, and now you tested your idea and learned something new. Last step: Exercise 3 asks you to explain how you worked it out. Can you tell me in your own words what you did?
+
+Child: First I found a number that 3 and 5 both go into, which is 15. Then I changed both fractions so they had 15 on the bottom. 2/3 became 10/15 and 3/5 became 9/15. Then I compared 10 and 9, and 10 is bigger, so 2/3 is bigger.
+
+Tutor: That is a perfect explanation! You can write exactly that in your homework. You were patient, you made a mistake and fixed it, and you never gave up. Give yourself a big high five! Would you like to try another one like this?
